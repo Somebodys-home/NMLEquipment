@@ -1,6 +1,5 @@
 package io.github.NoOne.nMLEquipment;
 
-import io.github.NoOne.menuSystem.MenuListener;
 import io.github.NoOne.nMLEquipment.listeners.EquipmentListener;
 import io.github.NoOne.nMLEquipment.saveMainHand.MainHandsConfig;
 import io.github.NoOne.nMLEquipment.saveMainHand.SaveMainHandListener;
@@ -38,7 +37,6 @@ public final class NMLEquipment extends JavaPlugin {
         }.runTaskLater(this, 1L);
 
         getCommand("equipment").setExecutor(new EquipmentCommand(this));
-        getServer().getPluginManager().registerEvents(new MenuListener(), this);
         getServer().getPluginManager().registerEvents(new EquipmentListener(this), this);
         getServer().getPluginManager().registerEvents(new SaveMainHandListener(this), this);
     }

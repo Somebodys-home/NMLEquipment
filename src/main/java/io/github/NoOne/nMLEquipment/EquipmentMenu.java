@@ -1,11 +1,11 @@
 package io.github.NoOne.nMLEquipment;
 
-import io.github.NoOne.menuSystem.Menu;
 import io.github.NoOne.nMLEquipment.listeners.EquipmentChangeEvent;
 import io.github.NoOne.nMLItems.ItemCreator;
 import io.github.NoOne.nMLItems.ItemSystem;
 import io.github.NoOne.nMLItems.enums.ItemStat;
 import io.github.NoOne.nMLItems.enums.ItemType;
+import io.github.NoOne.nMLMenus.Menu;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.Sound;

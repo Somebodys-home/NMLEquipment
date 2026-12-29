@@ -9,6 +9,7 @@ depend:
   - NMLItems
   - NMLAbilities
   - NMLSkills
+  - NMLMenus
 commands:
   equipment:
     description: Opens the equipment menu
